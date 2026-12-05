@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 主按钮：实心蓝，按下更深，禁用为淡灰 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape><solid android:color="@color/colorPrimaryDark" /><corners android:radius="14dp" /></shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape><solid android:color="@color/card_outline" /><corners android:radius="14dp" /></shape>
+    </item>
+    <item>
+        <shape><solid android:color="@color/colorPrimary" /><corners android:radius="14dp" /></shape>
+    </item>
+</selector>

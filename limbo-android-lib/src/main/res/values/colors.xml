@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 强调色：#0058FF -->
+    <color name="colorPrimary">#0058FF</color>
+    <color name="colorPrimaryDark">#0047CC</color>
+    <color name="colorAccent">#0058FF</color>
+
+    <!-- 背景 / 卡片 -->
+    <color name="window_background">#FDFDFD</color>
+    <color name="card_background">#EFEFEF</color>
+    <color name="card_border">#0058FF</color>
+    <color name="card_outline">#D3DBEA</color>
+    <!-- 卡片实心：极淡的一层，真正透出后面的玻璃/渐变 -->
+    <color name="card_fill">#12FFFFFF</color>
+    <color name="card_fill_strong">#26FFFFFF</color>
+    <color name="card_fill_pressed">#1F0058FF</color>
+    <!-- 文字三档 -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#5B6474</color>
+    <color name="text_tertiary">#8B95A7</color>
+
+    <color name="spinner_color1">#111827</color>
+
+    <color name="status_success">#0FA968</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_danger">#EF4444</color>
+
+    <!-- 底栏胶囊：未选中完全透明；按下/选中都是淡蓝，露后面的玻璃 -->
+    <color name="nav_pill_fill">#00000000</color>
+    <color name="nav_pill_press">#330058FF</color>
+    <color name="nav_pill_outline">#800058FF</color>
+    <!-- 列表项按下时的一层薄薄 colorPrimary -->
+    <color name="press_overlay">#1A0058FF</color>
+    <!-- 弹窗/弹出菜单的半透明玻璃底（约 70% 不透明白） -->
+    <color name="glass_panel">#B3FFFFFF</color>
+    <!-- 卡片玻璃壳：极淡的玻璃底色 + 细白边 -->
+    <color name="glass_shell">#0DFFFFFF</color>
+    <color name="glass_rim">#8CFFFFFF</color>
+
+    <!-- 全屏遮罩（引导/加载），半透明才看得到背后的玻璃 -->
+    <color name="scrim">#B3F2F5FB</color>
+    <color name="divider">#1F111827</color>
+    <!-- 状态栏使用透明，让渐变背景一路铺到顶部 -->
+    <color name="status_bar">#00000000</color>
+</resources>

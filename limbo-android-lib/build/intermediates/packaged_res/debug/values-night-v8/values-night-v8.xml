@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="light_status_bar">false</bool>
+    <color name="card_background">#141821</color>
+    <color name="card_border">#3D7BFF</color>
+    <color name="card_fill">#0FFFFFFF</color>
+    <color name="card_fill_pressed">#333D7BFF</color>
+    <color name="card_fill_strong">#1FFFFFFF</color>
+    <color name="card_outline">#2A3140</color>
+    <color name="colorAccent">#3D7BFF</color>
+    <color name="colorPrimary">#3D7BFF</color>
+    <color name="colorPrimaryDark">#0047CC</color>
+    <color name="divider">#26FFFFFF</color>
+    <color name="glass_panel">#B312151A</color>
+    <color name="glass_rim">#80FFFFFF</color>
+    <color name="glass_shell">#14FFFFFF</color>
+    <color name="nav_pill_fill">#00000000</color>
+    <color name="nav_pill_outline">#8C3D7BFF</color>
+    <color name="nav_pill_press">#4D3D7BFF</color>
+    <color name="press_overlay">#263D7BFF</color>
+    <color name="scrim">#CC0B0E15</color>
+    <color name="spinner_color1">#ECF1FA</color>
+    <color name="status_bar">#00000000</color>
+    <color name="status_danger">#F87171</color>
+    <color name="status_success">#34D399</color>
+    <color name="status_warning">#FBBF24</color>
+    <color name="text_primary">#ECF1FA</color>
+    <color name="text_secondary">#9AA4B7</color>
+    <color name="text_tertiary">#6B7488</color>
+    <color name="window_background">#0B0E15</color>
+</resources>

@@ -1,0 +1,264 @@
+diff --git a/meson.build b/meson.build
+index 69c1bb82..8555d831 100644
+--- a/meson.build
++++ b/meson.build
+@@ -295,7 +295,7 @@ have_glx = false
+ 
+ if with_egl
+    if cc.has_header('epoxy/egl.h', dependencies: epoxy_dep) and epoxy_dep.get_variable(pkgconfig: 'epoxy_has_egl') == '1'
+-      if with_host_windows or with_host_darwin
++      if with_host_windows or with_host_darwin or host_machine.system() == 'android'
+          have_egl = true
+       else
+          if libdrm_dep.found()
+diff --git a/src/mesa/util/os_misc.c b/src/mesa/util/os_misc.c
+index ca9bf7d4..9189f7f3 100644
+--- a/src/mesa/util/os_misc.c
++++ b/src/mesa/util/os_misc.c
+@@ -55,8 +55,11 @@
+ #if DETECT_OS_ANDROID
+ #  define LOG_TAG "MESA"
+ #  include <unistd.h>
+-#  include <log/log.h>
+-#  include <cutils/properties.h>
++#  include <android/log.h>
++#  include <sys/system_properties.h>
++#  ifndef LOG_PRI
++#    define LOG_PRI(priority, tag, ...) __android_log_print(priority, tag, __VA_ARGS__)
++#  endif
+ #elif DETECT_OS_LINUX || DETECT_OS_CYGWIN || DETECT_OS_SOLARIS || DETECT_OS_HURD
+ #  include <unistd.h>
+ #elif DETECT_OS_OPENBSD || DETECT_OS_FREEBSD
+@@ -72,7 +75,6 @@
+ #error unexpected platform in os_sysinfo.c
+ #endif
+ 
+-
+ void
+ os_log_message(const char *message)
+ {
+@@ -172,9 +174,9 @@ os_get_android_option(const char *name)
+       return entry->data;
+    }
+ 
+-   char value[PROPERTY_VALUE_MAX];
+-   char key[PROPERTY_KEY_MAX];
+-   char *p = key, *end = key + PROPERTY_KEY_MAX;
++   char value[PROP_VALUE_MAX];
++   char key[PROP_NAME_MAX];
++   char *p = key, *end = key + PROP_NAME_MAX;
+    /* add "mesa." prefix if necessary: */
+    if (strstr(name, "MESA_") != name)
+       p += strlcpy(p, "mesa.", end - p);
+@@ -188,7 +190,7 @@ os_get_android_option(const char *name)
+    }
+ 
+    const char *opt = NULL;
+-   int len = property_get(key, value, NULL);
++   int len = __system_property_get(key, value);
+    if (len > 1) {
+       opt = ralloc_strdup(options_tbl, value);
+    }
+diff --git a/src/meson.build b/src/meson.build
+index 138301c5..457ec157 100644
+--- a/src/meson.build
++++ b/src/meson.build
+@@ -48,9 +48,7 @@ virglrenderer_sources = [
+    'virglrenderer.c',
+ ]
+ 
+-vrend_winsys_gbm_sources = [
+-   'vrend/vrend_winsys_gbm.c',
+-]
++vrend_winsys_gbm_sources = []
+ 
+ vrend_winsys_egl_sources = [
+    'vrend/vrend_winsys_egl.c',
+@@ -166,6 +164,10 @@ virgl_depends = [
+    m_dep,
+    dl_dep,
+ ]
++liblog_dep = cc.find_library('log', required: false)
++if liblog_dep.found()
++   virgl_depends += [liblog_dep]
++endif
+ 
+ if with_tracing == 'perfetto'
+    virgl_depends += [vperfetto_min_dep]
+@@ -181,10 +183,7 @@ endif
+ 
+ virgl_sources += vrend_sources
+ 
+-if gbm_dep.found()
+-   virgl_sources += vrend_winsys_gbm_sources
+-   virgl_depends += [gbm_dep]
+-endif
++# GBM disabled for Android
+ 
+ if have_egl
+    virgl_sources += vrend_winsys_egl_sources
+diff --git a/src/virgl-version.h b/src/virgl-version.h
+new file mode 100644
+index 00000000..8e21e9c9
+--- /dev/null
++++ b/src/virgl-version.h
+@@ -0,0 +1,7 @@
++#ifndef VIRGL_VERSION_H
++#define VIRGL_VERSION_H
++#define VIRGL_VERSION_MAJOR 1
++#define VIRGL_VERSION_MINOR 0
++#define VIRGL_VERSION_PATCH 0
++#define VIRGL_VERSION_STRING "1.0.0"
++#endif
+diff --git a/src/virgl_context.c b/src/virgl_context.c
+index f7122a69..ec196033 100644
+--- a/src/virgl_context.c
++++ b/src/virgl_context.c
+@@ -40,11 +40,21 @@ static void
+ virgl_context_destroy_func(void *val)
+ {
+    struct virgl_context *ctx = val;
++   void (*destroy)(struct virgl_context *);
+ 
+-   if (ctx->in_fence_fd >= 0)
++   if (!ctx)
++      return;
++
++   if (ctx->in_fence_fd >= 0) {
+       close(ctx->in_fence_fd);
++      ctx->in_fence_fd = -1;
++   }
++
++   destroy = ctx->destroy;
++   ctx->destroy = NULL;
+ 
+-   ctx->destroy(ctx);
++   if (destroy)
++      destroy(ctx);
+ }
+ 
+ int
+@@ -80,6 +90,17 @@ virgl_context_add(struct virgl_context *ctx)
+ void
+ virgl_context_remove(uint32_t ctx_id)
+ {
++   struct virgl_context *ctx = util_hash_table_get(virgl_context_table,
++                                                   uintptr_to_pointer(ctx_id));
++   if (!ctx)
++      return;
++
++   if (ctx->destroy) {
++      void (*destroy)(struct virgl_context *) = ctx->destroy;
++      ctx->destroy = NULL;
++      destroy(ctx);
++   }
++
+    util_hash_table_remove(virgl_context_table, uintptr_to_pointer(ctx_id));
+ }
+ 
+diff --git a/src/vrend/vrend_decode.c b/src/vrend/vrend_decode.c
+index 7774a253..0f1825b8 100644
+--- a/src/vrend/vrend_decode.c
++++ b/src/vrend/vrend_decode.c
+@@ -1666,6 +1666,11 @@ static void vrend_decode_ctx_destroy(struct virgl_context *ctx)
+    TRACE_FUNC();
+    struct vrend_decode_ctx *dctx = (struct vrend_decode_ctx *)ctx;
+ 
++   /* never destroy context 0 from guest */
++   if (vrend_is_ctx0(dctx->grctx)) {
++      return;
++   }
++
+    vrend_destroy_context(dctx->grctx);
+    free(dctx);
+ }
+diff --git a/src/vrend/vrend_renderer.c b/src/vrend/vrend_renderer.c
+index 4bf88e09..c65257ad 100644
+--- a/src/vrend/vrend_renderer.c
++++ b/src/vrend/vrend_renderer.c
+@@ -3162,6 +3162,9 @@ void vrend_set_framebuffer_state(struct vrend_context *ctx,
+ 
+    struct vrend_sub_context *sub_ctx = ctx->sub;
+ 
++   if (!sub_ctx)
++      return;
++
+    glBindFramebuffer(GL_FRAMEBUFFER, sub_ctx->fb_id);
+ 
+    if (zsurf_handle) {
+@@ -7924,6 +7927,10 @@ static void destroy_active_markers_entry(struct hash_entry *entry)
+ }
+ #endif
+ 
++bool vrend_is_ctx0(struct vrend_context *ctx)
++{
++   return ctx == vrend_state.ctx0;
++}
+ void vrend_destroy_context(struct vrend_context *ctx)
+ {
+    bool switch_0 = (ctx == vrend_state.current_ctx);
+@@ -7933,20 +7940,22 @@ void vrend_destroy_context(struct vrend_context *ctx)
+       vrend_state.current_hw_ctx = NULL;
+    }
+ 
+-   vrend_clicbs->make_current(ctx->sub->gl_context);
+-   /* reset references on framebuffers */
+-   vrend_set_framebuffer_state(ctx, 0, NULL, 0);
++   if (ctx->sub) {
++      vrend_clicbs->make_current(ctx->sub->gl_context);
++      /* reset references on framebuffers */
++      vrend_set_framebuffer_state(ctx, 0, NULL, 0);
+ 
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_VERTEX, 0, 0);
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_FRAGMENT, 0, 0);
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_GEOMETRY, 0, 0);
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_TESS_CTRL, 0, 0);
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_TESS_EVAL, 0, 0);
+-   vrend_set_num_sampler_views(ctx, PIPE_SHADER_COMPUTE, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_VERTEX, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_FRAGMENT, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_GEOMETRY, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_TESS_CTRL, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_TESS_EVAL, 0, 0);
++      vrend_set_num_sampler_views(ctx, PIPE_SHADER_COMPUTE, 0, 0);
+ 
+-   vrend_set_streamout_targets(ctx, 0, 0, NULL);
++      vrend_set_streamout_targets(ctx, 0, 0, NULL);
+ 
+-   vrend_set_index_buffer(ctx, 0, 0, 0);
++      vrend_set_index_buffer(ctx, 0, 0, 0);
++   }
+ 
+    list_for_each_entry_safe_rev(struct vrend_sub_context, sub, &ctx->sub_ctxs, head) {
+       ctx->sub = sub;
+diff --git a/src/vrend/vrend_renderer.h b/src/vrend/vrend_renderer.h
+index adb1213a..eb447949 100644
+--- a/src/vrend/vrend_renderer.h
++++ b/src/vrend/vrend_renderer.h
+@@ -256,6 +256,7 @@ void vrend_set_framebuffer_state(struct vrend_context *ctx,
+ 
+ struct vrend_context *vrend_create_context(int id, uint32_t nlen, const char *debug_name);
+ void vrend_destroy_context(struct vrend_context *ctx);
++bool vrend_is_ctx0(struct vrend_context *ctx);
+ struct virgl_context *vrend_renderer_context_create(uint32_t handle,
+                                                     uint32_t nlen,
+                                                     const char *name);
+diff --git a/vtest/meson.build b/vtest/meson.build
+index c2bd2782..9900d17c 100644
+--- a/vtest/meson.build
++++ b/vtest/meson.build
+@@ -73,6 +73,14 @@ virgl_test_server = executable(
+    dependencies : [libvirglrenderer_dep, gallium_dep],
+    install : true
+ )
++# Android: build vtest server as a shared library for JNI integration
++libvirgl_test_server = shared_library(
++   'virgl_test_server',
++   vtest_sources,
++   c_args : [ '-fvisibility=default' ],
++   dependencies : vtest_depends,
++   install : true,
++)
+ 
+ if with_fuzzer
+    assert(cc.has_argument('-fsanitize=fuzzer'),

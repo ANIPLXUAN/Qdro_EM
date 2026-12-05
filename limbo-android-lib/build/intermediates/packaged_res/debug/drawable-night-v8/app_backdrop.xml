@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 夜间背景：深蓝黑渐变 + 右上角冷光，避免纯黑死板 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                    android:angle="290"
+                    android:startColor="#10141D"
+                    android:centerColor="#0A0D14"
+                    android:endColor="#05070C"
+                    android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                    android:centerX="0.86"
+                    android:centerY="0.04"
+                    android:gradientRadius="320dp"
+                    android:startColor="#332E6BFF"
+                    android:endColor="#002E6BFF"
+                    android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

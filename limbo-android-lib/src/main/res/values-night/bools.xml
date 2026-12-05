@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 夜间背景：状态栏必须用浅色图标，否则看不见 -->
+    <bool name="light_status_bar">false</bool>
+</resources>

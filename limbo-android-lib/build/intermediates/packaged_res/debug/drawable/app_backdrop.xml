@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用背景：一层很淡的纵向渐变 + 右上角一团冷光，给液态玻璃提供可折射的层次 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                    android:angle="290"
+                    android:startColor="#FAFCFF"
+                    android:centerColor="#F0F4FC"
+                    android:endColor="#E5ECF9"
+                    android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                    android:centerX="0.86"
+                    android:centerY="0.06"
+                    android:gradientRadius="340dp"
+                    android:startColor="#2E4D8DFF"
+                    android:endColor="#004D8DFF"
+                    android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

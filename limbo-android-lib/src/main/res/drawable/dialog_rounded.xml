@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 弹窗窗口背景：正常状态下是一块半透明圆角底板。
+     开启液态玻璃时 GlassDialogs 会用 shader 覆盖它；关闭液态玻璃时它就是可见的弹窗底板，
+     所以这里必须有实体颜色，不能全透明（否则弹窗会变成一个空壳）。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape="rectangle">
+    <solid android:color="@color/glass_panel" />
+    <corners android:radius="16dp" />
+</shape>

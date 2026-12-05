@@ -1,0 +1,164 @@
+-- Merging decision tree log ---
+manifest
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:2:1-75:12
+INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:2:1-75:12
+	package
+		INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:3:11-57
+	xmlns:android
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:2:11-69
+	android:installLocation
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:4:11-41
+uses-permission#android.permission.INTERNET
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:7:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:10:5-68
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:10:22-65
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:11:5-76
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:11:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:12:5-76
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:12:22-73
+uses-permission#android.permission.CHANGE_NETWORK_STATE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:13:5-79
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:13:22-76
+uses-permission#android.permission.VIBRATE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:14:5-66
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:14:22-63
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:15:5-80
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:15:22-77
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:16:5-77
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:16:22-74
+uses-feature#0x00020000
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:17:5-78
+	android:glEsVersion
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:17:19-51
+	android:required
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:17:52-75
+application
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:19:5-74:19
+	android:requestLegacyExternalStorage
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:26:13-56
+	android:hardwareAccelerated
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:22:13-47
+	android:roundIcon
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:24:13-55
+	android:largeHeap
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:25:13-37
+	android:icon
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:23:13-43
+	android:allowBackup
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:21:13-39
+	android:theme
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:27:13-44
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:20:13-76
+activity#com.max2idea.android.limbo.main.LimboFileManager
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:31:9-35:55
+	android:label
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:35:17-52
+	android:exported
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:33:17-41
+	android:configChanges
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:34:17-174
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:32:17-80
+activity#com.max2idea.android.limbo.main.LimboSDLActivity
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:37:9-44:51
+	android:label
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:41:17-46
+	android:launchMode
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:42:17-48
+	android:exported
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:39:17-41
+	tools:ignore
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:44:17-48
+	android:configChanges
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:40:17-174
+	android:theme
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:43:17-60
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:38:17-80
+activity#com.max2idea.android.limbo.main.LimboSettingsManager
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:46:9-52:51
+	android:label
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:50:17-49
+	android:exported
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:48:17-41
+	tools:ignore
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:52:17-48
+	android:configChanges
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:49:17-174
+	android:theme
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:51:17-53
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:47:17-84
+activity#com.max2idea.android.limbo.socketvideo.SocketVideoActivity
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:54:9-62:51
+	android:screenOrientation
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:60:17-60
+	android:label
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:58:17-54
+	android:launchMode
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:59:17-48
+	android:exported
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:56:17-41
+	tools:ignore
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:62:17-48
+	android:configChanges
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:57:17-174
+	android:theme
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:61:17-60
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:55:17-90
+service#com.max2idea.android.limbo.machine.MachineService
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:64:9-73:19
+	android:enabled
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:66:17-39
+	android:label
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:68:17-53
+	android:exported
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:67:17-41
+	tools:ignore
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:69:17-48
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:65:17-81
+intent-filter#action:name:com.max2idea.android.limbo.action.STARTVM
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:70:13-72:29
+action#com.max2idea.android.limbo.action.STARTVM
+ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:71:17-84
+	android:name
+		ADDED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml:71:25-81
+uses-sdk
+INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml
+INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from H:\Limbo-app-anplus\limbo-android-lib\src\main\AndroidManifest.xml

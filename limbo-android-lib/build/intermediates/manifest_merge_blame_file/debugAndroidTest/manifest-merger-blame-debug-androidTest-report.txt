@@ -1,0 +1,175 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.limbo.emu.lib.test" >
+4
+5    <uses-sdk
+5-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:5:5-74
+6        android:minSdkVersion="21"
+6-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:5:15-41
+7        android:targetSdkVersion="29" />
+7-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:5:42-71
+8
+9    <instrumentation
+9-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:11:5-15:72
+10        android:name="android.test.InstrumentationTestRunner"
+10-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:11:22-75
+11        android:functionalTest="false"
+11-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:14:22-52
+12        android:handleProfiling="false"
+12-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:13:22-53
+13        android:label="Tests for com.limbo.emu.lib.test"
+13-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:15:22-70
+14        android:targetPackage="com.limbo.emu.lib.test" />
+14-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:12:22-68
+15
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:5-67
+16-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:9:22-64
+17    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+17-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:5-80
+17-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:22-77
+18    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+18-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:5-81
+18-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:22-78
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+19-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:5-79
+19-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:22-76
+20    <uses-permission android:name="android.permission.WAKE_LOCK" />
+20-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:5-68
+20-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:22-65
+21    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+21-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:5-76
+21-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:22-73
+22    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+22-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:5-76
+22-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:22-73
+23    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+23-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:16:5-79
+23-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:16:22-76
+24    <uses-permission android:name="android.permission.VIBRATE" />
+24-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:5-66
+24-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:22-63
+25    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+25-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:5-80
+25-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:22-77
+26    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+26-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:5-77
+26-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:22-74
+27
+28    <uses-feature
+28-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:5-23:35
+29        android:glEsVersion="0x00020000"
+29-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:22:9-41
+30        android:required="true" />
+30-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:23:9-32
+31
+32    <application
+32-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:7:5-9:19
+33        android:name="com.max2idea.android.limbo.main.LimboApplication"
+33-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:26:9-72
+34        android:allowBackup="true"
+34-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:27:9-35
+35        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+35-->[androidx.core:core:1.1.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\2f0ebd418a73a00824e04695a60ec1d8\transformed\core-1.1.0\AndroidManifest.xml:24:18-86
+36        android:debuggable="true"
+37        android:extractNativeLibs="true"
+38        android:hardwareAccelerated="true"
+38-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:28:9-43
+39        android:icon="@drawable/limbo"
+39-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:29:9-39
+40        android:largeHeap="true"
+40-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:30:9-33
+41        android:requestLegacyExternalStorage="true"
+41-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:31:9-52
+42        android:roundIcon="@drawable/limbo_circle"
+42-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:32:9-51
+43        android:theme="@style/AppTheme" >
+43-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:33:9-40
+44        <uses-library android:name="android.test.runner" />
+44-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:8:9-60
+44-->H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest315969520750455038.xml:8:23-57
+45
+46        <activity
+46-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:9-38:51
+47            android:name="com.max2idea.android.limbo.main.LimboFileManager"
+47-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:13-76
+48            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize"
+48-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:13-170
+49            android:exported="false"
+49-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:13-37
+50            android:label="@string/filemanager" />
+50-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:13-48
+51        <activity
+51-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:9-46:47
+52            android:name="com.max2idea.android.limbo.main.LimboSDLActivity"
+52-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:40:13-76
+53            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize"
+53-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:13-170
+54            android:exported="false"
+54-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:13-37
+55            android:label="Limbo ANIPLUS"
+55-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:13-42
+56            android:launchMode="singleTask"
+56-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:44:13-44
+57            android:theme="@style/AppTheme.NoActionBar" />
+57-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:13-56
+58        <activity
+58-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:47:9-53:47
+59            android:name="com.max2idea.android.limbo.main.LimboSettingsManager"
+59-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:48:13-80
+60            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize"
+60-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:49:13-170
+61            android:exported="false"
+61-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:50:13-37
+62            android:label="@string/Settings"
+62-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:51:13-45
+63            android:theme="@style/SettingsTheme" />
+63-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:13-49
+64        <activity
+64-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:9-62:47
+65            android:name="com.max2idea.android.limbo.socketvideo.SocketVideoActivity"
+65-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:55:13-86
+66            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize"
+66-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:56:13-170
+67            android:exported="false"
+67-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:13-37
+68            android:label="@string/displaySocket"
+68-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:13-50
+69            android:launchMode="singleTask"
+69-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:13-44
+70            android:screenOrientation="sensorLandscape"
+70-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:60:13-56
+71            android:theme="@style/AppTheme.NoActionBar" />
+71-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:13-56
+72
+73        <service
+73-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:9-73:19
+74            android:name="com.max2idea.android.limbo.machine.MachineService"
+74-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:65:13-77
+75            android:enabled="true"
+75-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:13-35
+76            android:exported="false"
+76-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:67:13-37
+77            android:label="@string/limboservice" >
+77-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:68:13-49
+78            <intent-filter>
+78-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:70:13-72:29
+79                <action android:name="com.max2idea.android.limbo.action.STARTVM" />
+79-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:17-84
+79-->[:limbo-android-lib] H:\Limbo-app-anplus\limbo-android-lib\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:25-81
+80            </intent-filter>
+81        </service>
+82
+83        <provider
+83-->[androidx.lifecycle:lifecycle-process:2.2.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\c359d9390bb6ca9ef9f03e627c676094\transformed\jetified-lifecycle-process-2.2.0\AndroidManifest.xml:25:9-29:43
+84            android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.2.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\c359d9390bb6ca9ef9f03e627c676094\transformed\jetified-lifecycle-process-2.2.0\AndroidManifest.xml:26:13-79
+85            android:authorities="com.limbo.emu.lib.test.lifecycle-process"
+85-->[androidx.lifecycle:lifecycle-process:2.2.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\c359d9390bb6ca9ef9f03e627c676094\transformed\jetified-lifecycle-process-2.2.0\AndroidManifest.xml:27:13-69
+86            android:exported="false"
+86-->[androidx.lifecycle:lifecycle-process:2.2.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\c359d9390bb6ca9ef9f03e627c676094\transformed\jetified-lifecycle-process-2.2.0\AndroidManifest.xml:28:13-37
+87            android:multiprocess="true" />
+87-->[androidx.lifecycle:lifecycle-process:2.2.0] C:\Users\ANIPLXUAN\.gradle\caches\transforms-3\c359d9390bb6ca9ef9f03e627c676094\transformed\jetified-lifecycle-process-2.2.0\AndroidManifest.xml:29:13-40
+88    </application>
+89
+90</manifest>
