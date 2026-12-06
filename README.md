@@ -1,8 +1,8 @@
 # Qdro_EM
 
-**QEMU on Droid — Emulator Machine.** 基于 Limbo Emulator 深度定制的 Android QEMU 前端，支持多架构虚拟机模拟、Inferno iOS 模拟实验、VirtIO 设备、henge aarch64 直通加速等功能。
+**QEMU on Droid — Emulator Machine.**原名Limbo ANIPLUS 基于 Limbo Emulator 深度定制的 Android QEMU 前端，支持多架构虚拟机模拟、Inferno iOS 模拟实验、VirtIO 设备、henge aarch64 直通加速等功能。
 
-**QEMU on Droid — Emulator Machine.** A deeply customized Android QEMU frontend based on Limbo Emulator, supporting multi-architecture VM emulation, experimental Inferno iOS simulation, VirtIO devices, and henge aarch64 passthrough acceleration.
+**QEMU on Droid — Emulator Machine.**Originally called Limbo ANIPLUS A deeply customized Android QEMU frontend based on Limbo Emulator, supporting multi-architecture VM emulation, experimental Inferno iOS simulation, VirtIO devices, and henge aarch64 passthrough acceleration.
 
 > Note: internal package name and native library names still use the original identifiers for compatibility; only the user-facing product name is Qdro_EM.
 
