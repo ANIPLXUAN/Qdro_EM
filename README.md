@@ -1,8 +1,10 @@
-# Limbo ANIPL Plus
+# Qdro_EM
 
-基于 Limbo Emulator 深度定制的 Android QEMU 前端，支持多架构虚拟机模拟、Inferno iOS 模拟实验、VirtIO 设备、henge aarch64 直通加速等功能。
+**QEMU on Droid — Emulator Machine.** 基于 Limbo Emulator 深度定制的 Android QEMU 前端，支持多架构虚拟机模拟、Inferno iOS 模拟实验、VirtIO 设备、henge aarch64 直通加速等功能。
 
-A deeply customized Android QEMU frontend based on Limbo Emulator, supporting multi-architecture VM emulation, experimental Inferno iOS simulation, VirtIO devices, and henge aarch64 passthrough acceleration.
+**QEMU on Droid — Emulator Machine.** A deeply customized Android QEMU frontend based on Limbo Emulator, supporting multi-architecture VM emulation, experimental Inferno iOS simulation, VirtIO devices, and henge aarch64 passthrough acceleration.
+
+> Note: internal package name and native library names still use the original identifiers for compatibility; only the user-facing product name is Qdro_EM.
 
 ---
 
@@ -64,7 +66,7 @@ KVM / henge / TCG 三者互斥，勾选一个自动取消其他。henge 仅适�
 - VirtIO-Win 驱动下载
 - Linux ISO 镜像下载（Debian / Ubuntu / Alpine）
 - BIOS / UEFI 固件下载
-- Limbo 版本更新检查
+- Qdro_EM 版本更新检查
 - 官方 Wiki / 社区交流
 
 ### 🛠️ 高级功能
@@ -81,7 +83,7 @@ KVM / henge / TCG 三者互斥，勾选一个自动取消其他。henge 仅适�
 
 ## 📥 下载
 
-从 [Releases](https://github.com/ANIPLXUAN/limbo_aniplus/releases) 页面下载最新 APK。
+从 [Releases](https://github.com/ANIPLXUAN/qdro_em/releases) 页面下载最新 APK。
 
 ### 系统要求
 
@@ -137,8 +139,8 @@ KVM / henge / TCG 三者互斥，勾选一个自动取消其他。henge 仅适�
 ### 构建步骤
 
 ```bash
-git clone https://github.com/ANIPLXUAN/limbo_aniplus.git
-cd limbo_aniplus
+git clone https://github.com/ANIPLXUAN/qdro_em.git
+cd qdro_em
 
 # 编译 x86 版本
 ./gradlew :app:assembleDebug
@@ -179,8 +181,8 @@ limbo-android-lib/src/main/jniLibs/arm64/
 ## 📂 项目结构
 
 ```
-limbo_aniplus/
-├── limbo-android-lib/          # 核心库（Java + JNI + 资源）
+qdro_em/
+├── limbo-android-lib/          # 核心库（Java + JNI + 资源，目录名保留原标识）
 │   ├── src/main/java/          # Java 源码
 │   │   └── com/max2idea/android/limbo/
 │   │       ├── main/           # 主界面、SDL 界面
@@ -192,7 +194,7 @@ limbo_aniplus/
 │   │       └── ...
 │   ├── src/main/jni/           # C 源码
 │   │   ├── vm-executor-jni.c   # JNI 桥接层
-│   │   └─��� ...
+│   │   └── ...
 │   ├── src/main/res/           # 资源
 │   │   ├── layout/             # 布局
 │   │   ├── drawable/           # Vector 图标
@@ -276,15 +278,16 @@ limbo_aniplus/
 
 ## 📮 联系方式
 
-- GitHub Issues: [提交问题](https://github.com/ANIPLXUAN/limbo_aniplus/issues)
-- GitHub Discussions: [参与讨论](https://github.com/ANIPLXUAN/limbo_aniplus/discussions)
+- GitHub Issues: [提交问题](https://github.com/ANIPLXUAN/qdro_em/issues)
+- GitHub Discussions: [参与讨论](https://github.com/ANIPLXUAN/qdro_em/discussions)
 - QQ 群: [点击加入](https://qm.qq.com/q/v43fiddffU)
 
 ---
 
 <p align="center">
-  <b>Limbo ANIPL Plus</b><br>
-  Made with ❤️ by ANIPLXUAN
+  <b>Qdro_EM</b><br>
+  QEMU on Droid — Emulator Machine<br>
+  Made with ❤️ by the Qdro_EM team
 </p>
 
 ---
@@ -340,7 +343,7 @@ KVM / henge / TCG are mutually exclusive; selecting one automatically deselects 
 - VirtIO-Win driver download
 - Linux ISO downloads (Debian / Ubuntu / Alpine)
 - BIOS / UEFI firmware downloads
-- Limbo update checker
+- Qdro_EM update checker
 - Official Wiki / Community
 
 ### 🛠️ Advanced Features
@@ -357,7 +360,7 @@ KVM / henge / TCG are mutually exclusive; selecting one automatically deselects 
 
 ## 📥 Download
 
-Download the latest APK from the [Releases](https://github.com/ANIPLXUAN/limbo_aniplus/releases) page.
+Download the latest APK from the [Releases](https://github.com/ANIPLXUAN/qdro_em/releases) page.
 
 ### Requirements
 
@@ -413,8 +416,8 @@ Download the latest APK from the [Releases](https://github.com/ANIPLXUAN/limbo_a
 ### Build Steps
 
 ```bash
-git clone https://github.com/ANIPLXUAN/limbo_aniplus.git
-cd limbo_aniplus
+git clone https://github.com/ANIPLXUAN/qdro_em.git
+cd qdro_em
 
 # Build x86 variant
 ./gradlew :app:assembleDebug
@@ -455,8 +458,8 @@ limbo-android-lib/src/main/jniLibs/arm64/
 ## 📂 Project Structure
 
 ```
-limbo_aniplus/
-├── limbo-android-lib/          # Core library (Java + JNI + resources)
+qdro_em/
+├── limbo-android-lib/          # Core library (Java + JNI + resources; directory name kept for compatibility)
 │   ├── src/main/java/          # Java sources
 │   │   └── com/max2idea/android/limbo/
 │   │       ├── main/           # Main UI, SDL UI
@@ -552,13 +555,14 @@ Full license texts:
 
 ## 📮 Contact
 
-- GitHub Issues: [Open an issue](https://github.com/ANIPLXUAN/limbo_aniplus/issues)
-- GitHub Discussions: [Join the discussion](https://github.com/ANIPLXUAN/limbo_aniplus/discussions)
+- GitHub Issues: [Open an issue](https://github.com/ANIPLXUAN/qdro_em/issues)
+- GitHub Discussions: [Join the discussion](https://github.com/ANIPLXUAN/qdro_em/discussions)
 - QQ Group: [Click to join](https://qm.qq.com/q/v43fiddffU)
 
 ---
 
 <p align="center">
-  <b>Limbo ANIPL Plus</b><br>
-  Made with ❤️ by ANIPLXUAN
+  <b>Qdro_EM</b><br>
+  QEMU on Droid — Emulator Machine<br>
+  Made with ❤️ by the Qdro_EM team
 </p>
